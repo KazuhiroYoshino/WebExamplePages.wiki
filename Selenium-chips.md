@@ -1,1 +1,1 @@
-Welcome to the WebExamplePages wiki!
+## Selenium IDEやkatalonのような記録機能を利用したスクリプト作成だけではチョット困難なものを集めました。
